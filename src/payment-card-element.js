@@ -170,14 +170,14 @@ template.innerHTML = `
 
       <div class="field">
         <label for="cvc">CVC</label>
-        <input id="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123"
+        <input id="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC"
           aria-describedby="cvcErr" />
         <div class="error" id="cvcErr"></div>
       </div>
 
       <div class="field span2">
         <label for="postal">Postal code</label>
-        <input id="postal" autocomplete="postal-code" placeholder="02124"
+        <input id="postal" autocomplete="postal-code" placeholder="Postal code"
           aria-describedby="postalErr" />
         <div class="error" id="postalErr"></div>
       </div>
