@@ -1,0 +1,21 @@
+{
+  "name": "payment-card-element",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Framework-agnostic payment card UI Web Component with validation + tokenization + demo.",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 5173",
+    "server": "node server/index.js",
+    "start": "concurrently -k \"npm:server\" \"npm:dev\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "vite": "^6.0.0"
+  }
+}
